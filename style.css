@@ -1,0 +1,342 @@
+/* ===== style.css - external theme (req b.ii) ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+  background-color: #fef9f2;
+  color: #2e1b0f;
+  line-height: 1.5;
+  display: grid;
+  grid-template-rows: auto 1fr auto;   /* sticky footer via grid (req b.i) */
+  min-height: 100vh;
+}
+
+/* --- header & navigation --- */
+.page-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2rem;
+  background-color: #fae4d1;
+  border-bottom: 4px solid #c99e78;
+}
+
+.logo h1 {
+  font-size: 1.9rem;
+  font-weight: 500;
+  color: #5c3e2d;
+  letter-spacing: 1px;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+.main-nav a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #4a2e1b;
+  padding: 0.4rem 0.2rem;
+  border-bottom: 2px solid transparent;
+  transition: 0.2s;
+}
+
+.main-nav a:hover, .main-nav a.active {
+  border-bottom-color: #b47b56;
+  color: #2b1a0e;
+}
+
+/* --- banner (background image) --- */
+.banner {
+  background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.2)), url('https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1400&auto=format') center/cover no-repeat;
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.banner-content {
+  background: rgba(44, 24, 16, 0.65);
+  padding: 2rem 2.5rem;
+  border-radius: 30px;
+  backdrop-filter: blur(3px);
+}
+
+.banner h2 {
+  font-size: 2.8rem;
+  margin-bottom: 0.5rem;
+  text-shadow: 2px 2px 4px #00000030;
+}
+
+.banner p {
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #d48d5c;
+  color: white;
+  text-decoration: none;
+  padding: 0.9rem 2.2rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1.2rem;
+  transition: 0.25s;
+  border: 2px solid #ffebd2;
+}
+
+.btn:hover {
+  background-color: #b56f42;
+  transform: scale(1.02);
+}
+
+/* --- featured products grid (external style) --- */
+.featured-products {
+  padding: 3rem 2rem;
+  max-width: 1300px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.featured-products h2 {
+  font-size: 2.4rem;
+  text-align: center;
+  margin-bottom: 2.5rem;
+  color: #4f2f1a;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.product-card {
+  background: white;
+  border-radius: 24px;
+  padding: 1.2rem 1rem 1.5rem;
+  box-shadow: 0 12px 22px -10px rgba(94, 51, 20, 0.2);
+  text-align: center;
+  transition: 0.25s;
+  border: 1px solid #f1dac2;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 28px -10px #8b5a3c;
+}
+
+.product-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 18px;
+  margin-bottom: 1rem;
+  border: 3px solid #fae4d1;
+}
+
+.product-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.4rem;
+}
+
+.price {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #9b5e2e;
+}
+
+/* --- about preview (home) --- */
+.about-preview {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  background-color: #f9e9db;
+  padding: 3rem 2rem;
+}
+
+.about-text h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  color: #3b2416;
+}
+
+.about-text p {
+  font-size: 1.2rem;
+  margin-bottom: 1.8rem;
+  max-width: 500px;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 2px solid #b47b56;
+  color: #5a3c27;
+  padding: 0.7rem 2rem;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.btn-secondary:hover {
+  background-color: #b47b56;
+  color: white;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 30px;
+  box-shadow: 0 20px 25px -10px #7b573b;
+  border: 4px solid #fff3e2;
+}
+
+/* --- contact section (homepage) with table & map --- */
+.contact-section {
+  padding: 3rem 2rem;
+  background-color: #fff7ed;
+}
+
+.contact-section h2 {
+  font-size: 2.4rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #4f2f1a;
+}
+
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.form-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 0.8rem;
+  background: #fae4d1;
+  padding: 1.5rem 1.8rem;
+  border-radius: 32px;
+  box-shadow: inset 0 1px 4px #ffe6d3, 0 6px 12px #ccb197;
+}
+
+.form-table td {
+  padding: 0.3rem 0.6rem;
+}
+
+.form-table label {
+  font-weight: 600;
+  color: #3e2b1b;
+  white-space: nowrap;
+}
+
+.form-table input,
+.form-table textarea {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: 2px solid #e1c0a5;
+  border-radius: 40px;
+  font-family: inherit;
+  font-size: 1rem;
+  background: white;
+}
+
+.form-table textarea {
+  border-radius: 24px;
+  resize: vertical;
+}
+
+.btn-submit {
+  background-color: #7f5a3a;
+  color: white;
+  border: none;
+  padding: 0.8rem 2rem;
+  border-radius: 40px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.2s;
+  border: 1px solid #b48b62;
+}
+
+.btn-submit:hover {
+  background-color: #62472f;
+}
+
+.map-frame iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  border-radius: 32px;
+  border: 4px solid #fae4d1;
+  box-shadow: 0 8px 18px #bb9f86;
+}
+
+/* --- footer --- */
+.page-footer {
+  background-color: #2e1f14;
+  color: #f2ddd0;
+  padding: 2rem 2rem 1rem;
+  text-align: center;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.social a {
+  color: #fadbc8;
+  margin: 0 0.8rem;
+  font-size: 1.6rem;
+  transition: 0.2s;
+}
+
+.social a:hover {
+  color: #eab676;
+}
+
+.address p, .hours p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.copyright {
+  border-top: 1px solid #5b4638;
+  padding-top: 1.2rem;
+  font-size: 0.9rem;
+}
+
+/* --- responsiveness --- */
+@media (max-width: 700px) {
+  .page-header {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .about-preview {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+  }
+  .banner h2 {
+    font-size: 2rem;
+  }
+}

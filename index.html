@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sweet Delights · modern bakery</title>
+    <!-- External style: controls global theme (req b.ii) -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Font Awesome for clean social icons (optional, enhances look) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- internal style for featured products page (products.html) will be placed there; inline for contact form on contact.html -->
+  </head>
+  <body>
+    <!-- HEADER (logo + nav) consistently placed -->
+    <header class="page-header">
+      <div class="logo">
+        <h1>🍰 Sweet Delights</h1>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- BANNER section with large image & Shop Now button -->
+      <section class="banner">
+        <div class="banner-content">
+          <h2>Freshly baked with love</h2>
+          <p>Artisan bread, custom cakes & delightful pastries</p>
+          <a href="products.html" class="btn shop-now">Shop Now →</a>
+        </div>
+        <!-- background image in CSS -->
+      </section>
+
+      <!-- FEATURED PRODUCTS grid (req b.i: grid layout) -->
+      <section class="featured-products">
+        <h2>Our Bestsellers</h2>
+        <div class="product-grid">
+          <div class="product-card">
+            <img src="ac.jpg" alt="Raspberry croissant" />
+            <h3>Almond croissant</h3>
+            <p class="price">RM4.50</p>
+          </div>
+          <div class="product-card">
+            <img src="dc.jpg" alt="Chocolate cupcake" />
+            <h3>Double chocolate cupcake</h3>
+            <p class="price">RM4.90</p>
+          </div>
+          <div class="product-card">
+            <img src="cc.jpg" alt="Chocalate Cookie" />
+            <h3>Chocalate Cookie</h3>
+            <p class="price">RM5.20</p>
+          </div>
+          <div class="product-card">
+            <img src="cd.jpg" alt="Chocalate Donut" />
+            <h3>Chocalate Donut</h3>
+            <p class="price">RM4.80</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-preview">
+        <div class="about-text">
+          <h2>From our family to yours</h2>
+          <p>
+            Sweet Delights has been a local favourite since 1995. We use organic flour, real butter, and a pinch of
+            happiness. Every item is baked fresh daily.
+          </p>
+          <a href="about.html" class="btn-secondary">Read our story →</a>
+        </div>
+        <div class="about-image">
+          <img
+            src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&auto=format"
+            alt="Baker in shop"
+            loading="lazy" />
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION (homepage) with form + embedded map (req a.v: table structures form) -->
+      <section class="contact-section">
+        <h2>Drop us a line</h2>
+        <div class="contact-wrapper">
+          <!-- form inside table (req a.v) -->
+          <form class="contact-form" onsubmit="alert('Thank you! We’ll reply soon.'); return false;">
+            <table class="form-table">
+              <tr>
+                <td><label for="name-home">Name</label></td>
+                <td><input type="text" id="name-home" name="name" required placeholder="Your name" /></td>
+              </tr>
+              <tr>
+                <td><label for="email-home">Email</label></td>
+                <td><input type="email" id="email-home" name="email" required placeholder="you@example.com" /></td>
+              </tr>
+              <tr>
+                <td><label for="msg-home">Message</label></td>
+                <td>
+                  <textarea
+                    id="msg-home"
+                    name="message"
+                    rows="3"
+                    required
+                    placeholder="What would you like to say?"></textarea>
+                </td>
+              </tr>
+              <tr>
+                <td></td>
+                <td><button type="submit" class="btn-submit">Send message</button></td>
+              </tr>
+            </table>
+          </form>
+          <!-- embedded map (iframe = frame, satisfies frames requirement) -->
+          <div class="map-frame">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3983.642449075188!2d101.43709637515915!3d3.420390151539269!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc67097dd456ef%3A0xac624cbc5021f2f0!2sHe%20%26%20She%20Coffee%40UNISEL!5e0!3m2!1sen!2smy!4v1739869200000!5m2!1sen!2smy"
+              width="600"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER with social links, address, hours -->
+    <footer class="page-footer">
+      <div class="footer-content">
+        <div class="social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+        </div>
+        <div class="address">
+          <p>UNIVERSITY OF SELANGOR</p>
+        </div>
+        <div class="hours">
+          <p>Mon–Sat: 7am – 7pm | Sun: 8am – 2pm</p>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2025 Sweet Delights Bakery. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

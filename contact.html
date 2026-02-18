@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Sweet Delights</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <header class="page-header">
+    <div class="logo"><h1>🍰 Sweet Delights</h1></div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main style="padding: 2rem; max-width: 1200px; margin: auto;">
+    <h2 style="font-size: 2.5rem; text-align: center; color:#4f2f1a;">📞 get in touch</h2>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-top: 2rem;">
+
+      <!-- CONTACT FORM with inline styles (req b.iv) and table structure (req a.v) -->
+      <form onsubmit="alert('Thanks for reaching out! We’ll answer within 24h.'); return false;" style="background: #fae9db; padding: 2rem; border-radius: 48px; box-shadow: 0 12px 20px #b59275;">
+        <table style="width:100%; border-spacing: 0 1.2rem; font-size: 1.1rem;" cellpadding="6">
+          <tr style="background-color: #fef3e9;" >
+            <td style="font-weight: 700; color: #3b281c; padding-left: 1rem;"><label for="name">Your name</label></td>
+            <td><input type="text" id="name" name="name" required placeholder="e.g. Adam" style="width:100%; padding:0.8rem 1.2rem; border:3px solid #dbb99a; border-radius: 50px; font-size:1rem;"></td>
+          </tr>
+          <tr style="background-color: #fef3e9;">
+            <td style="font-weight: 700; color: #3b281c; padding-left: 1rem;"><label for="email">Email</label></td>
+            <td><input type="email" id="email" name="email" required placeholder="A@gmail.com" style="width:100%; padding:0.8rem 1.2rem; border:3px solid #dbb99a; border-radius: 50px;"></td>
+          </tr>
+          <tr style="background-color: #fef3e9;">
+            <td style="font-weight: 700; color: #3b281c; padding-left: 1rem;"><label for="message">Message</label></td>
+            <td><textarea id="message" name="message" rows="4" required placeholder="I’d love to order a cake..." style="width:100%; padding:0.8rem 1.2rem; border:3px solid #dbb99a; border-radius: 30px; resize:vertical;"></textarea></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td><button type="submit" style="background-color:#996633; color:white; border:none; padding:0.9rem 2.5rem; border-radius:60px; font-weight:bold; font-size:1.2rem; cursor:pointer; border:2px solid #ffddbb;">Send now ➔</button></td>
+          </tr>
+        </table>
+        <p style="margin-top:1rem; font-size:0.9rem; text-align:center;">✉️ we reply within one business day</p>
+      </form>
+
+      <!-- embedded map (frame) + extra contact info -->
+      <div style="display: flex; flex-direction: column; gap: 1.8rem;">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3983.642449075188!2d101.43709637515915!3d3.420390151539269!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc67097dd456ef%3A0xac624cbc5021f2f0!2sHe%20%26%20She%20Coffee%40UNISEL!5e0!3m2!1sen!2smy!4v1739869200000!5m2!1sen!2smy"
+          width="600"
+          height="450"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      <div style="background: #e5cfbc; border-radius: 40px; padding: 1.8rem; text-align: center;">
+          <p style="font-weight: bold; font-size:1.3rem;">📍 UNIVERSITY OF SELANGOR</p>
+          <p>📅 Open today until 7pm</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    <div class="footer-content">
+      <div class="social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-pinterest"></i></a>
+      </div>
+      <div class="address"><p>UNIVERSITY OF SELANGOR</p></div>
+      <div class="hours"><p>Mon–Sat: 7am – 7pm | Sun: 8am – 2pm</p></div>
+    </div>
+    <div class="copyright"><p>&copy; 2025 Sweet Delights Bakery</p></div>
+  </footer>
+</body>
+</html>

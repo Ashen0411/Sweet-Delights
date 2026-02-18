@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Products - Sweet Delights</title>
+  <!-- external theme (global) -->
+  <link rel="stylesheet" href="style.css">
+  <!-- INTERNAL STYLE for Featured Product page (req b.iii) -->
+  <style>
+    /* internal style overrides / additions specifically for products page */
+    .products-page main {
+      background: #fffaf3;
+    }
+    .products-page h2 {
+      font-family: 'Georgia', serif;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #6b3d1c;
+      border-bottom: 3px dotted #c7a07b;
+      padding-bottom: 0.5rem;
+    }
+    .product-grid-full {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .product-grid-full .card {
+      background: #fef6e9;
+      border-radius: 42px 42px 30px 30px;
+      padding: 1.5rem 1rem;
+      border: 2px solid #e7cbb2;
+      transition: all 0.2s;
+    }
+    .product-grid-full .card:hover {
+      border-color: #ac7f58;
+      background: #fff3e0;
+    }
+    .product-grid-full img {
+      border-radius: 36px;
+      aspect-ratio: 1/1;
+      object-fit: cover;
+      border: 3px solid #dcb28b;
+    }
+    .price-badge {
+      background: #a1662f;
+      color: white;
+      font-weight: bold;
+      font-size: 1.3rem;
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      display: inline-block;
+      margin-top: 0.7rem;
+    }
+    .note {
+      text-align: center;
+      font-style: italic;
+      background: #ecdac9;
+      padding: 1rem;
+      border-radius: 60px;
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="products-page">
+  <header class="page-header">
+    <div class="logo"><h1>🍰 Sweet Delights</h1></div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main style="padding: 2rem; max-width: 1300px; margin: 0 auto;">
+    <h2 style="font-size: 2.5rem;">✨ all our treats ✨</h2>
+    <div class="product-grid-full">
+      <!-- product cards (internal style controls look) -->
+      <div class="card">
+        <img src="bc.jpg" alt="Croissant" width="100%">
+        <h3>Butter croissant</h3>
+        <p>Flaky, golden, 16 layers</p>
+        <span class="price-badge">RM4.50</span>
+      </div>
+      <div class="card">
+        <img src="rv.jpg" width="100%" alt="Cupcake">
+        <h3>Red velvet cupcake</h3>
+        <p>Cream cheese frosting</p>
+        <span class="price-badge">RM3.90</span>
+      </div>
+      <div class="card">
+        <img src="s.jpg" width="100%" alt="Sourdough">
+        <h3>sourdough</h3>
+        <p>Seeded crust</p>
+        <span class="price-badge">RM6.50</span>
+      </div>
+      <div class="card">
+        <img src="sr.jpg" width="100%" alt="Sausage Rolls">
+        <h3>Sausage Rolls</h3>
+        <p>Meaty</p>
+        <span class="price-badge">RM2.80</span>
+      </div>
+      <div class="card">
+        <img src="scr.jpg" width="100%" alt="Cinnamon roll">
+        <h3>Sticky cinnamon roll</h3>
+        <p>Cream cheese drizzle</p>
+        <span class="price-badge">RM6.90</span>
+      </div>
+      <div class="card">
+        <img src="fb.jpg" width="220&" alt="Baguette">
+        <h3>French baguette</h3>
+        <p>Crispy, airy crumb</p>
+        <span class="price-badge">RM4.80</span>
+      </div>
+    </div>
+    <p class="note">🍩 ask about our custom cake designs! minimum 48h notice</p>
+  </main>
+
+  <footer class="page-footer">
+    <div class="footer-content">
+      <div class="social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-pinterest"></i></a>
+      </div>
+      <div class="address"><p>UNIVERSITY OF SELANGOR</p></div>
+      <div class="hours"><p>Mon–Sat: 7am – 7pm | Sun: 8am – 2pm</p></div>
+    </div>
+    <div class="copyright"><p>&copy; 2025 Sweet Delights Bakery</p></div>
+  </footer>
+</body>
+</html>
